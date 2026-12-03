@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.1](https://github.com/k0sind/k0sind/compare/v1.6.0...v1.6.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** bump k8s.io/client-go from 0.37.2 to 0.37.3 ([bff14af](https://github.com/k0sind/k0sind/commit/bff14afaf256cb79e21b2bb1acf6614d351973f8))
+
 ## [1.6.0](https://github.com/k0sind/k0sind/compare/v1.5.0...v1.6.0) (2026-11-21)
 
 
