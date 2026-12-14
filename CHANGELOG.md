@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.6.2](https://github.com/k0sind/k0sind/compare/v1.6.1...v1.6.2) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** bump golang.org/x/term from 0.47.0 to 0.49.0 ([94e5c64](https://github.com/k0sind/k0sind/commit/94e5c64ea732ddb52c95db2d54edd03d651851f7))
+* **deps:** bump k8s.io/client-go from 0.37.3 to 0.37.4 ([1c14173](https://github.com/k0sind/k0sind/commit/1c14173f4b1b1f0fd1f7d8f3417d144dbdf17997))
+
 ## [1.6.1](https://github.com/k0sind/k0sind/compare/v1.6.0...v1.6.1) (2026-12-03)
 
 
